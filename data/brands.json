@@ -329,6 +329,21 @@
       "imageCount": 80
     },
     {
+      "slug": "meljac",
+      "name": "Meljac",
+      "nameCn": "",
+      "website": "https://www.meljac.com",
+      "tagline": "Meljac 是法国高端电气开关与插座品牌",
+      "categories": [],
+      "aliases": [],
+      "report": "BAL_reports_md/ABOUT_MELJAC_v1.md",
+      "logo": "BAL_media/ABOUT_MELJAC_media/Logo_Meljac_official.svg",
+      "updatedAt": "2026-10-28",
+      "letter": "M",
+      "wordCount": 17278,
+      "imageCount": 65
+    },
+    {
       "slug": "muuto",
       "name": "Muuto",
       "nameCn": "穆托",
