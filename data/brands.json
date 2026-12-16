@@ -252,6 +252,21 @@
       "imageCount": 78
     },
     {
+      "slug": "fsb",
+      "name": "Fsb (Franz Schneider Brakel)",
+      "nameCn": "",
+      "website": "https://www.fsb.de",
+      "tagline": "据 Die Deutsche Wirtschaft 2026 年估算",
+      "categories": [],
+      "aliases": [],
+      "report": "BAL_reports_md/ABOUT_FSB_v1.md",
+      "logo": "BAL_media/ABOUT_FSB_media/Logo_FSB.png",
+      "updatedAt": "2026-12-07",
+      "letter": "F",
+      "wordCount": 13823,
+      "imageCount": 63
+    },
+    {
       "slug": "gaggenau",
       "name": "Gaggenau",
       "nameCn": "嘉格纳",
