@@ -334,7 +334,9 @@
       "nameCn": "",
       "website": "https://www.meljac.com",
       "tagline": "Meljac 是法国高端电气开关与插座品牌",
-      "categories": [],
+      "categories": [
+        "home-furniture-lifestyle"
+      ],
       "aliases": [],
       "report": "BAL_reports_md/ABOUT_MELJAC_v1.md",
       "logo": "BAL_media/ABOUT_MELJAC_media/Logo_Meljac_official.svg",
