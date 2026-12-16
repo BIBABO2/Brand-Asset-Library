@@ -357,6 +357,21 @@
       "imageCount": 38
     },
     {
+      "slug": "olivari",
+      "name": "Olivari",
+      "nameCn": "",
+      "website": "https://www.olivari.it",
+      "tagline": "Olivari（奥利瓦里） 是创立于 1911 年的意大利家族独立建筑五金品牌",
+      "categories": [],
+      "aliases": [],
+      "report": "BAL_reports_md/ABOUT_OLIVARI_v1.md",
+      "logo": "BAL_media/ABOUT_OLIVARI_media/Logo_Olivari.png",
+      "updatedAt": "2026-12-03",
+      "letter": "O",
+      "wordCount": 15620,
+      "imageCount": 56
+    },
+    {
       "slug": "rimadesio",
       "name": "Rimadesio",
       "nameCn": "",
