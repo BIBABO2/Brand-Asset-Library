@@ -246,6 +246,7 @@ function markdownToArticleHtml(md, opts) {
   if (firstH2 > -1 && entries.length) {
     let head = body.slice(0, firstH2);
     const tail = body.slice(firstH2);
+    head = head.replace(/(?:<hr\s*\/?>\s*)*$/, '');
     head = head.replace(/<table>[\s\S]*?<\/table>\s*$/, '');
     head = head.replace(/<ol>[\s\S]*?<\/ol>\s*$/, '');
     head = head.replace(/<p>\s*(\*\*)?目录(\*\*)?\s*<\/p>\s*$/, '');
