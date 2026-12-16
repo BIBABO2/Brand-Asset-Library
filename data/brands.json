@@ -95,6 +95,21 @@
   ],
   "brands": [
     {
+      "slug": "agape",
+      "name": "Agape 品牌深度解读报告",
+      "nameCn": "",
+      "website": "https://www.agapedesign.it/en-GB/about",
+      "tagline": "关键认知：Agape 从来不是一家靠“大规模标准化洁具走量”的制造商",
+      "categories": [],
+      "aliases": [],
+      "report": "BAL_reports_md/ABOUT_AGAPE_v2.md",
+      "logo": "BAL_media/ABOUT_AGAPE_media/Logo_Agape.png",
+      "updatedAt": "2026-12-10",
+      "letter": "A",
+      "wordCount": 11562,
+      "imageCount": 59
+    },
+    {
       "slug": "alessi",
       "name": "Alessi",
       "nameCn": "阿莱西",
