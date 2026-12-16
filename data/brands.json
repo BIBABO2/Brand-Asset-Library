@@ -141,13 +141,11 @@
       "nameCn": "",
       "website": "https://www.axor-design.com",
       "tagline": "AXOR（雅生） 是德国汉斯格雅集团（Hansgrohe SE）于 1993 年创立的独立高…",
-      "categories": [
-        "bathroom"
-      ],
+      "categories": [],
       "aliases": [],
       "report": "BAL_reports_md/ABOUT_AXOR_v2.md",
       "logo": "BAL_media/ABOUT_AXOR_media/Logo_AXOR.png",
-      "updatedAt": "2026-12-17",
+      "updatedAt": "2026-12-02",
       "letter": "A",
       "wordCount": 13143,
       "imageCount": 56
