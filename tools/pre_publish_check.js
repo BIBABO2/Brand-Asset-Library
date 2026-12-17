@@ -40,4 +40,12 @@ if (missing.length > 0) {
   process.exit(1);
 }
 
-console.log(`✓ 发布审核通过：${brandsData.brands.length} 个索引品牌均已纳入 Git 追踪。`);
+const libWin = {};
+new Function('window', fs.readFileSync('data/library.js', 'utf8'))(libWin);
+const libData = libWin.BAL_DATA || {};
+if ((libData.brands || []).length !== brandsData.brands.length || (libData.stats && libData.stats.brands !== brandsData.brands.length)) {
+  console.error(`✗ 发布审核未通过：data/library.js 品牌数 (${(libData.brands || []).length}) 或 stats.brands (${libData.stats && libData.stats.brands}) 与 data/brands.json (${brandsData.brands.length}) 不一致！`);
+  process.exit(1);
+}
+
+console.log(`✓ 发布审核通过：${brandsData.brands.length} 个索引品牌均已纳入 Git 追踪，且 library.js 统计一致。`);
