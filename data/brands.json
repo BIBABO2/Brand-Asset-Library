@@ -96,17 +96,19 @@
   "brands": [
     {
       "slug": "agape",
-      "name": "Agape 品牌深度解读报告",
+      "name": "Agape",
       "nameCn": "",
-      "website": "https://www.agapedesign.it/en-GB/about",
-      "tagline": "关键认知：Agape 从来不是一家靠“大规模标准化洁具走量”的制造商",
-      "categories": [],
+      "website": "https://www.agapedesign.it",
+      "tagline": "意大利高端建筑卫浴品牌，由建筑师兄弟创立",
+      "categories": [
+        "bathroom"
+      ],
       "aliases": [],
       "report": "BAL_reports_md/ABOUT_AGAPE_v2.md",
       "logo": "BAL_media/ABOUT_AGAPE_media/Logo_Agape.png",
       "updatedAt": "2026-12-17",
       "letter": "A",
-      "wordCount": 11555,
+      "wordCount": 11548,
       "imageCount": 59
     },
     {
@@ -155,7 +157,7 @@
       "name": "Axor",
       "nameCn": "",
       "website": "https://www.axor-design.com",
-      "tagline": "AXOR（雅生） 是德国汉斯格雅集团（Hansgrohe SE）于 1993 年创立的独立高…",
+      "tagline": "德国汉斯格雅集团旗下高端设计卫浴与厨房五金品牌",
       "categories": [
         "bathroom"
       ],
@@ -268,11 +270,13 @@
     },
     {
       "slug": "fsb",
-      "name": "Fsb (Franz Schneider Brakel)",
+      "name": "FSB",
       "nameCn": "",
       "website": "https://www.fsb.de",
-      "tagline": "据 Die Deutsche Wirtschaft 2026 年估算",
-      "categories": [],
+      "tagline": "德国百年建筑五金与门把手制造商",
+      "categories": [
+        "hardware"
+      ],
       "aliases": [],
       "report": "BAL_reports_md/ABOUT_FSB_v1.md",
       "logo": "BAL_media/ABOUT_FSB_media/Logo_FSB.png",
@@ -348,7 +352,7 @@
       "name": "Meljac",
       "nameCn": "",
       "website": "https://www.meljac.com",
-      "tagline": "Meljac 是法国高端电气开关与插座品牌",
+      "tagline": "法国高端实心黄铜电气开关与插座品牌",
       "categories": [
         "home-furniture-lifestyle"
       ],
@@ -408,8 +412,10 @@
       "name": "Olivari",
       "nameCn": "",
       "website": "https://www.olivari.it",
-      "tagline": "Olivari（奥利瓦里） 是创立于 1911 年的意大利家族独立建筑五金品牌",
-      "categories": [],
+      "tagline": "意大利百年家族独立建筑门把手品牌",
+      "categories": [
+        "hardware"
+      ],
       "aliases": [],
       "report": "BAL_reports_md/ABOUT_OLIVARI_v1.md",
       "logo": "BAL_media/ABOUT_OLIVARI_media/Logo_Olivari.png",
