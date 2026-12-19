@@ -242,3 +242,4 @@
 
 1. 每次执行 `node tools/build_site.js` 后，若仅发布部分品牌，必须过滤 `data/brands.json`、`data/library.js`（含 `stats` 计数）与 `data/search/manifest.js`，确保只包含已纳入 Git 提交的品牌。
 2. 推送前必须运行 `node tools/pre_publish_check.js`，确认所有索引品牌均已纳入 Git 追踪且 `library.js` 统计一致，通过后方可 `git commit` 与 `git push`。
+3. 官网发布流程不再自动生成 `BAL_reports_html/` 单文件 HTML，且在线阅读页不保留「下载单文件 HTML」功能按钮。

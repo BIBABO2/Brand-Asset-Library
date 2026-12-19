@@ -104,9 +104,7 @@ function reportPage(opts) {
     : tagHtml(null);
   const title = (brand.name + (brand.nameCn ? ' ' + brand.nameCn : '')) + ' · 品牌资产库';
   const desc = brand.tagline || (brand.name + ' 品牌解读报告');
-  const download = downloadHref
-    ? '<a class="btn ghost" href="' + esc(downloadHref) + '" download>下载单文件 HTML</a>'
-    : '';
+  const download = '';
   return `<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
