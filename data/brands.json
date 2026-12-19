@@ -231,6 +231,21 @@
       "imageCount": 103
     },
     {
+      "slug": "christofle",
+      "name": "Christofle",
+      "nameCn": "昆庭",
+      "website": "https://www.christofle.com",
+      "tagline": "Christofle（中文官方译名“昆庭”）是创立于法国巴黎的奢华银器、餐桌艺术与家居器物世…",
+      "categories": [],
+      "aliases": [],
+      "report": "BAL_reports_md/ABOUT_CHRISTOFLE_v1.md",
+      "logo": "BAL_media/ABOUT_CHRISTOFLE_media/Logo_Christofle.png",
+      "updatedAt": "2026-12-01",
+      "letter": "C",
+      "wordCount": 12949,
+      "imageCount": 62
+    },
+    {
       "slug": "elica",
       "name": "Elica",
       "nameCn": "",
