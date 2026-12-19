@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "categories": [
     {
       "id": "tools-industry",
@@ -235,8 +235,10 @@
       "name": "Christofle",
       "nameCn": "昆庭",
       "website": "https://www.christofle.com",
-      "tagline": "Christofle（中文官方译名“昆庭”）是创立于法国巴黎的奢华银器、餐桌艺术与家居器物世…",
-      "categories": [],
+      "tagline": "法国百年奢华银器世家，以电解镀银工艺与餐桌艺术闻名",
+      "categories": [
+        "home-furniture-lifestyle"
+      ],
       "aliases": [],
       "report": "BAL_reports_md/ABOUT_CHRISTOFLE_v1.md",
       "logo": "BAL_media/ABOUT_CHRISTOFLE_media/Logo_Christofle.png",
