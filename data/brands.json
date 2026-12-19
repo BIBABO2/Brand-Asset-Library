@@ -368,6 +368,23 @@
       "imageCount": 80
     },
     {
+      "slug": "mbf",
+      "name": "MB&F",
+      "nameCn": "",
+      "website": "https://www.mbandf.com",
+      "tagline": "瑞士独立制表概念实验室，以立体机械钟表雕塑作品闻名",
+      "categories": [
+        "watch-mechanics"
+      ],
+      "aliases": [],
+      "report": "BAL_reports_md/ABOUT_MBF_v2.md",
+      "logo": "BAL_media/ABOUT_MBF_media/Logo_MBF.png",
+      "updatedAt": "2026-12-19",
+      "letter": "M",
+      "wordCount": 15003,
+      "imageCount": 43
+    },
+    {
       "slug": "meljac",
       "name": "Meljac",
       "nameCn": "",
