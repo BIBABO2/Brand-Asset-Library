@@ -99,7 +99,7 @@
       "name": "Agape",
       "nameCn": "",
       "website": "https://www.agapedesign.it",
-      "tagline": "意大利高端建筑卫浴品牌，由建筑师兄弟创立",
+      "tagline": "意大利建筑卫浴品牌，以编辑型制造与空间雕塑洁具闻名",
       "categories": [
         "bathroom"
       ],
@@ -154,10 +154,10 @@
     },
     {
       "slug": "axor",
-      "name": "Axor",
-      "nameCn": "",
+      "name": "AXOR",
+      "nameCn": "雅生",
       "website": "https://www.axor-design.com",
-      "tagline": "德国汉斯格雅集团旗下高端设计卫浴与厨房五金品牌",
+      "tagline": "德国高端设计卫浴品牌，汉斯格雅集团旗下大师共创水具体系",
       "categories": [
         "bathroom"
       ],
@@ -171,17 +171,20 @@
     },
     {
       "slug": "boffi",
-      "name": "Boffi 品牌深度解读报告",
+      "name": "Boffi",
       "nameCn": "",
-      "website": "https://www.boffi.com/en/",
-      "tagline": "",
-      "categories": [],
+      "website": "https://www.boffi.com",
+      "tagline": "意大利高端整体厨卫品牌，以建筑级厨房与卫浴系统闻名",
+      "categories": [
+        "kitchen-appliance",
+        "bathroom"
+      ],
       "aliases": [],
       "report": "BAL_reports_md/ABOUT_BOFFI_v2.md",
       "logo": "BAL_media/ABOUT_BOFFI_media/Logo_Boffi.png",
-      "updatedAt": "2026-12-10",
+      "updatedAt": "2026-12-19",
       "letter": "B",
-      "wordCount": 8800,
+      "wordCount": 8785,
       "imageCount": 54
     },
     {
@@ -273,16 +276,16 @@
       "name": "FSB",
       "nameCn": "",
       "website": "https://www.fsb.de",
-      "tagline": "德国百年建筑五金与门把手制造商",
+      "tagline": "德国百年建筑五金品牌，以人体工学门把手与执手设计闻名",
       "categories": [
         "hardware"
       ],
       "aliases": [],
       "report": "BAL_reports_md/ABOUT_FSB_v1.md",
       "logo": "BAL_media/ABOUT_FSB_media/Logo_FSB.png",
-      "updatedAt": "2026-12-07",
+      "updatedAt": "2026-12-19",
       "letter": "F",
-      "wordCount": 13823,
+      "wordCount": 13820,
       "imageCount": 63
     },
     {
@@ -352,16 +355,16 @@
       "name": "Meljac",
       "nameCn": "",
       "website": "https://www.meljac.com",
-      "tagline": "法国高端实心黄铜电气开关与插座品牌",
+      "tagline": "法国高端电气开关品牌，以实心黄铜面板与水滴拨杆闻名",
       "categories": [
         "home-furniture-lifestyle"
       ],
       "aliases": [],
       "report": "BAL_reports_md/ABOUT_MELJAC_v1.md",
       "logo": "BAL_media/ABOUT_MELJAC_media/Logo_Meljac_official.svg",
-      "updatedAt": "2026-10-28",
+      "updatedAt": "2026-12-19",
       "letter": "M",
-      "wordCount": 17278,
+      "wordCount": 17282,
       "imageCount": 65
     },
     {
@@ -412,14 +415,14 @@
       "name": "Olivari",
       "nameCn": "",
       "website": "https://www.olivari.it",
-      "tagline": "意大利百年家族独立建筑门把手品牌",
+      "tagline": "意大利家族建筑五金品牌，以大师联名黄铜门把手闻名",
       "categories": [
         "hardware"
       ],
       "aliases": [],
       "report": "BAL_reports_md/ABOUT_OLIVARI_v1.md",
       "logo": "BAL_media/ABOUT_OLIVARI_media/Logo_Olivari.png",
-      "updatedAt": "2026-12-03",
+      "updatedAt": "2026-12-19",
       "letter": "O",
       "wordCount": 15620,
       "imageCount": 56

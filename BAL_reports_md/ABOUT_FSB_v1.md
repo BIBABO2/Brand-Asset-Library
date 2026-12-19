@@ -1,8 +1,8 @@
-# ABOUT FSB (Franz Schneider Brakel)
-
-![FSB 官方品牌标识](../BAL_media/ABOUT_FSB_media/Logo_FSB.png)
+# ABOUT FSB
 
 更新于 2026-12-08  ·  基于 v4.4
+
+![FSB 官方品牌标识](../BAL_media/ABOUT_FSB_media/Logo_FSB.png)
 
 目录
 

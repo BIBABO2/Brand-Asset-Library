@@ -1,7 +1,13 @@
+# ABOUT MELJAC
+
 更新于 2026-10-28  ·  基于 v4.4
 
 ![Meljac 品牌标识](../BAL_media/ABOUT_MELJAC_media/Logo_Meljac_official_1600_cropped.png)
 
+目录
+
+|  |  |
+|---|---|
 | [01 开篇](#01-开篇) | [09 Design 设计：黄铜板里的工程与取舍](#09-design-设计黄铜板里的工程与取舍) |
 | [02 品牌概述](#02-品牌概述) | [10 Experience 体验：定制、交期与一座宫殿的地板](#10-experience-体验定制交期与一座宫殿的地板) |
 | [03 Brand 品牌：从阿韦龙山村到墙上珠宝](#03-brand-品牌从阿韦龙山村到墙上珠宝) | [11 Competition 竞品：四种高端开关逻辑](#11-competition-竞品四种高端开关逻辑) |
