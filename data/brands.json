@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-22",
   "categories": [
     {
       "id": "tools-industry",
@@ -246,6 +246,24 @@
       "letter": "C",
       "wordCount": 12949,
       "imageCount": 62
+    },
+    {
+      "slug": "dornbracht",
+      "name": "Dornbracht",
+      "nameCn": "当代",
+      "website": "https://www.dornbracht.com",
+      "tagline": "德国高端厨卫五金品牌，以建筑级龙头与水疗系统闻名",
+      "categories": [
+        "bathroom",
+        "kitchen-appliance"
+      ],
+      "aliases": [],
+      "report": "BAL_reports_md/ABOUT_DORNBRACHT_v1.md",
+      "logo": "BAL_media/ABOUT_DORNBRACHT_media/Logo_DORNBRACHT_1600.png",
+      "updatedAt": "2026-10-28",
+      "letter": "D",
+      "wordCount": 22496,
+      "imageCount": 100
     },
     {
       "slug": "elica",

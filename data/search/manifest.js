@@ -1,1 +1,1 @@
-window.BAL_SEARCH_MANIFEST = ["agape","alessi","artemide","axor","boffi","cassina","ceadesign","christofle","elica","flos","fsb","gaggenau","gessi","luceplan","mbf","meljac","muuto","oikos","olivari","rimadesio","thg","usm","vipp","vitra"];
+window.BAL_SEARCH_MANIFEST = ["agape","alessi","artemide","axor","boffi","cassina","ceadesign","christofle","dornbracht","elica","flos","fsb","gaggenau","gessi","luceplan","mbf","meljac","muuto","oikos","olivari","rimadesio","thg","usm","vipp","vitra"];
